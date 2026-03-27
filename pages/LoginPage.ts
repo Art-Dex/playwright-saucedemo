@@ -28,4 +28,8 @@ export class LoginPage {
   async getErrorText() {
     return await this.errorMessage.textContent();
   }
+
+  async isErrorMessageVisible() {
+    return await this.errorMessage.isVisible();
+  }
 }
